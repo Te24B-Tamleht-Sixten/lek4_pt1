@@ -1,0 +1,28 @@
+body{
+    background-image: url("./img/showcase.jpg")
+}
+h1{
+    background: yellow;
+    border: 2px black solid;
+    border-radius: 5px;
+    font-family: roboto;
+    text-align: center;
+}
+.HTML{
+    border: 2px black solid;
+    border-radius: 5px;
+    background-color: rgb(176, 174, 174);
+}
+.CSS{
+    border: 2px black solid;
+    border-radius: 5px;
+    background-color: rgb(176, 174, 174);
+}
+.JS{
+    border: 2px black solid;
+    border-radius: 5px;
+    background-color: rgb(176, 174, 174);   
+}
+.IMAGES{
+    margin-left: 300px;
+}
